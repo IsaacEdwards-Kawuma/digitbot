@@ -1,133 +1,5 @@
 [
 {
-"title": "Omdia Total Vehicle Sales",
-"country": "USD",
-"date": "2026-12-01T10:15:00-05:00",
-"impact": "Low",
-"forecast": "15.8M",
-"previous": "15.5M"
-},
-{
-"title": "API Weekly Statistical Bulletin",
-"country": "USD",
-"date": "2026-12-01T16:30:00-05:00",
-"impact": "Low",
-"forecast": "",
-"previous": ""
-},
-{
-"title": "Building Consents m/m",
-"country": "NZD",
-"date": "2026-12-01T16:45:00-05:00",
-"impact": "Low",
-"forecast": "",
-"previous": "-7.9%"
-},
-{
-"title": "Overseas Trade Index q/q",
-"country": "NZD",
-"date": "2026-12-01T16:45:00-05:00",
-"impact": "Low",
-"forecast": "3.1%",
-"previous": "-9.0%"
-},
-{
-"title": "Monetary Base y/y",
-"country": "JPY",
-"date": "2026-12-01T18:50:00-05:00",
-"impact": "Low",
-"forecast": "-11.2%",
-"previous": "-13.6%"
-},
-{
-"title": "GDP q/q",
-"country": "AUD",
-"date": "2026-12-01T19:30:00-05:00",
-"impact": "High",
-"forecast": "0.5%",
-"previous": "0.4%"
-},
-{
-"title": "Consumer Confidence",
-"country": "JPY",
-"date": "2026-12-02T00:00:00-05:00",
-"impact": "Low",
-"forecast": "34.6",
-"previous": "35.0"
-},
-{
-"title": "CPI m/m",
-"country": "CHF",
-"date": "2026-12-02T02:30:00-05:00",
-"impact": "High",
-"forecast": "-0.2%",
-"previous": "0.2%"
-},
-{
-"title": "French Gov Budget Balance",
-"country": "EUR",
-"date": "2026-12-02T02:45:00-05:00",
-"impact": "Low",
-"forecast": "",
-"previous": "-159.2B"
-},
-{
-"title": "Spanish Unemployment Change",
-"country": "EUR",
-"date": "2026-12-02T03:00:00-05:00",
-"impact": "Low",
-"forecast": "14.2K",
-"previous": "43.1K"
-},
-{
-"title": "ECB President Lagarde Speaks",
-"country": "EUR",
-"date": "2026-12-02T03:40:00-05:00",
-"impact": "Medium",
-"forecast": "",
-"previous": ""
-},
-{
-"title": "Italian Monthly Unemployment Rate",
-"country": "EUR",
-"date": "2026-12-02T04:00:00-05:00",
-"impact": "Low",
-"forecast": "6.3%",
-"previous": "6.3%"
-},
-{
-"title": "Unemployment Rate",
-"country": "EUR",
-"date": "2026-12-02T05:00:00-05:00",
-"impact": "Low",
-"forecast": "6.5%",
-"previous": "6.5%"
-},
-{
-"title": "MPC Member Mann Speaks",
-"country": "GBP",
-"date": "2026-12-02T05:05:00-05:00",
-"impact": "Low",
-"forecast": "",
-"previous": ""
-},
-{
-"title": "ADP Non-Farm Employment Change",
-"country": "USD",
-"date": "2026-12-02T08:15:00-05:00",
-"impact": "Low",
-"forecast": "80K",
-"previous": "86K"
-},
-{
-"title": "Crude Oil Inventories",
-"country": "USD",
-"date": "2026-12-02T10:30:00-05:00",
-"impact": "Low",
-"forecast": "1.0M",
-"previous": "1.1M"
-},
-{
 "title": "ANZ Commodity Prices m/m",
 "country": "NZD",
 "date": "2026-12-02T19:00:00-05:00",
@@ -224,14 +96,6 @@
 "previous": "2.5%"
 },
 {
-"title": "French 10-y Bond Auction",
-"country": "EUR",
-"date": "2026-12-03T05:18:00-05:00",
-"impact": "Low",
-"forecast": "",
-"previous": ""
-},
-{
 "title": "Challenger Job Cuts y/y",
 "country": "USD",
 "date": "2026-12-03T05:30:00-05:00",
@@ -284,7 +148,7 @@
 "country": "USD",
 "date": "2026-12-03T10:30:00-05:00",
 "impact": "Low",
-"forecast": "-21B",
+"forecast": "-22B",
 "previous": "-24B"
 },
 {
