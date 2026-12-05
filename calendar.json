@@ -1,37 +1,5 @@
 [
 {
-"title": "French Industrial Production m/m",
-"country": "EUR",
-"date": "2026-12-04T02:45:00-05:00",
-"impact": "Low",
-"forecast": "0.2%",
-"previous": "-0.5%"
-},
-{
-"title": "Construction PMI",
-"country": "GBP",
-"date": "2026-12-04T04:30:00-05:00",
-"impact": "Low",
-"forecast": "44.2",
-"previous": "43.6"
-},
-{
-"title": "Italian Retail Sales m/m",
-"country": "EUR",
-"date": "2026-12-04T05:00:00-05:00",
-"impact": "Low",
-"forecast": "0.1%",
-"previous": "0.1%"
-},
-{
-"title": "Retail Sales m/m",
-"country": "EUR",
-"date": "2026-12-04T05:00:00-05:00",
-"impact": "Low",
-"forecast": "0.3%",
-"previous": "-0.7%"
-},
-{
 "title": "Employment Change",
 "country": "CAD",
 "date": "2026-12-04T08:30:00-05:00",
