@@ -1,125 +1,5 @@
 [
 {
-"title": "RBA Press Conference",
-"country": "AUD",
-"date": "2026-12-07T23:30:00-05:00",
-"impact": "High",
-"forecast": "",
-"previous": ""
-},
-{
-"title": "Economy Watchers Sentiment",
-"country": "JPY",
-"date": "2026-12-08T00:00:00-05:00",
-"impact": "Low",
-"forecast": "45.7",
-"previous": "46.1"
-},
-{
-"title": "German Industrial Production m/m",
-"country": "EUR",
-"date": "2026-12-08T02:00:00-05:00",
-"impact": "Low",
-"forecast": "-0.1%",
-"previous": "0.7%"
-},
-{
-"title": "Italian Bank Holiday",
-"country": "EUR",
-"date": "2026-12-08T02:03:00-05:00",
-"impact": "Holiday",
-"forecast": "",
-"previous": ""
-},
-{
-"title": "French Trade Balance",
-"country": "EUR",
-"date": "2026-12-08T02:45:00-05:00",
-"impact": "Low",
-"forecast": "-6.4B",
-"previous": "-7.3B"
-},
-{
-"title": "10-y Bond Auction",
-"country": "GBP",
-"date": "2026-12-08T05:02:00-05:00",
-"impact": "Low",
-"forecast": "",
-"previous": "5.27|3.4"
-},
-{
-"title": "NFIB Small Business Index",
-"country": "USD",
-"date": "2026-12-08T06:00:00-05:00",
-"impact": "Low",
-"forecast": "98.0",
-"previous": "97.8"
-},
-{
-"title": "ADP Weekly Employment Change",
-"country": "USD",
-"date": "2026-12-08T08:14:00-05:00",
-"impact": "Low",
-"forecast": "",
-"previous": "21.0K"
-},
-{
-"title": "ADP Weekly Employment Change",
-"country": "USD",
-"date": "2026-12-08T08:15:00-05:00",
-"impact": "Low",
-"forecast": "",
-"previous": "16.5K"
-},
-{
-"title": "Trade Balance",
-"country": "CAD",
-"date": "2026-12-08T08:30:00-05:00",
-"impact": "Low",
-"forecast": "4.9B",
-"previous": "5.4B"
-},
-{
-"title": "Revised Nonfarm Productivity q/q",
-"country": "USD",
-"date": "2026-12-08T08:30:00-05:00",
-"impact": "Low",
-"forecast": "4.5%",
-"previous": "3.6%"
-},
-{
-"title": "Revised Unit Labor Costs q/q",
-"country": "USD",
-"date": "2026-12-08T08:30:00-05:00",
-"impact": "Low",
-"forecast": "-1.4%",
-"previous": "-0.7%"
-},
-{
-"title": "Trade Balance",
-"country": "USD",
-"date": "2026-12-08T08:30:00-05:00",
-"impact": "Low",
-"forecast": "-119.3B",
-"previous": "-105.0B"
-},
-{
-"title": "Treasury Sec Bessent Speaks",
-"country": "USD",
-"date": "2026-12-08T09:30:00-05:00",
-"impact": "Medium",
-"forecast": "",
-"previous": ""
-},
-{
-"title": "10-y Bond Auction",
-"country": "USD",
-"date": "2026-12-08T13:01:00-05:00",
-"impact": "Low",
-"forecast": "",
-"previous": "5.02|2.5"
-},
-{
 "title": "API Weekly Statistical Bulletin",
 "country": "USD",
 "date": "2026-12-08T16:30:00-05:00",
@@ -236,7 +116,7 @@
 "country": "USD",
 "date": "2026-12-09T10:00:00-05:00",
 "impact": "Low",
-"forecast": "3.65B",
+"forecast": "3.65M",
 "previous": "3.75M"
 },
 {
