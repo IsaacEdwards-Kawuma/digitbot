@@ -1,45 +1,5 @@
 [
 {
-"title": "National Core CPI y/y",
-"country": "JPY",
-"date": "2026-12-17T18:30:00-05:00",
-"impact": "Low",
-"forecast": "2.6%",
-"previous": "2.2%"
-},
-{
-"title": "ANZ Business Confidence",
-"country": "NZD",
-"date": "2026-12-17T19:00:00-05:00",
-"impact": "Low",
-"forecast": "",
-"previous": "57.0"
-},
-{
-"title": "GfK Consumer Confidence",
-"country": "GBP",
-"date": "2026-12-17T19:01:00-05:00",
-"impact": "Low",
-"forecast": "-21",
-"previous": "-22"
-},
-{
-"title": "BOJ Policy Rate",
-"country": "JPY",
-"date": "2026-12-17T21:53:00-05:00",
-"impact": "High",
-"forecast": "<1.50%",
-"previous": "<1.25%"
-},
-{
-"title": "Monetary Policy Statement",
-"country": "JPY",
-"date": "2026-12-17T21:53:00-05:00",
-"impact": "High",
-"forecast": "",
-"previous": ""
-},
-{
 "title": "BOJ Press Conference",
 "country": "JPY",
 "date": "2026-12-18T01:30:00-05:00",
