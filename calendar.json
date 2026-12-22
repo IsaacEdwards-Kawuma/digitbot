@@ -1,37 +1,5 @@
 [
 {
-"title": "Private Sector Credit m/m",
-"country": "AUD",
-"date": "2026-12-20T19:30:00-05:00",
-"impact": "Low",
-"forecast": "0.4%",
-"previous": "0.4%"
-},
-{
-"title": "1-y Loan Prime Rate",
-"country": "CNY",
-"date": "2026-12-20T20:00:00-05:00",
-"impact": "Low",
-"forecast": "3.00%",
-"previous": "3.00%"
-},
-{
-"title": "5-y Loan Prime Rate",
-"country": "CNY",
-"date": "2026-12-20T20:00:00-05:00",
-"impact": "Low",
-"forecast": "3.50%",
-"previous": "3.50%"
-},
-{
-"title": "Credit Card Spending y/y",
-"country": "NZD",
-"date": "2026-12-20T21:00:00-05:00",
-"impact": "Low",
-"forecast": "",
-"previous": "5.0%"
-},
-{
 "title": "German Buba Monthly Report",
 "country": "EUR",
 "date": "2026-12-21T06:00:00-05:00",
