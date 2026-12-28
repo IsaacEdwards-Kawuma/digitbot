@@ -1,21 +1,5 @@
 [
 {
-"title": "Bank Holiday",
-"country": "NZD",
-"date": "2026-12-27T15:00:00-05:00",
-"impact": "Holiday",
-"forecast": "",
-"previous": ""
-},
-{
-"title": "Bank Holiday",
-"country": "AUD",
-"date": "2026-12-27T16:00:00-05:00",
-"impact": "Holiday",
-"forecast": "",
-"previous": ""
-},
-{
 "title": "BOJ Summary of Opinions",
 "country": "JPY",
 "date": "2026-12-27T18:50:00-05:00",
@@ -70,6 +54,14 @@
 "impact": "Low",
 "forecast": "0.5%",
 "previous": "0.9%"
+},
+{
+"title": "President Trump Speaks",
+"country": "USD",
+"date": "2026-12-28T09:30:00-05:00",
+"impact": "Medium",
+"forecast": "",
+"previous": ""
 },
 {
 "title": "HPI m/m",
