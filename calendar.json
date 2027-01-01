@@ -1,29 +1,5 @@
 [
 {
-"title": "German Bank Holiday",
-"country": "EUR",
-"date": "2026-12-31T02:02:00-05:00",
-"impact": "Holiday",
-"forecast": "",
-"previous": ""
-},
-{
-"title": "Unemployment Claims",
-"country": "USD",
-"date": "2026-12-31T08:30:00-05:00",
-"impact": "Low",
-"forecast": "188K",
-"previous": "181K"
-},
-{
-"title": "Natural Gas Storage",
-"country": "USD",
-"date": "2026-12-31T10:30:00-05:00",
-"impact": "Low",
-"forecast": "-92B",
-"previous": "-101B"
-},
-{
 "title": "Bank Holiday",
 "country": "NZD",
 "date": "2026-12-31T15:00:00-05:00",
